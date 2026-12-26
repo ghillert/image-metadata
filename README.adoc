@@ -94,10 +94,9 @@ Please also see the EXIF tag documentation at https://exiftool.org/TagNames/EXIF
 
 ==== Standard Java
 
-- https://www.oracle.com/java/technologies/downloads/#java21[Java 21] or
-- https://www.oracle.com/java/technologies/downloads/#java17[Java 17]
+Building and running the application requires https://www.oracle.com/java/technologies/downloads/#java25[Java 25 (LTS)] or later.
 
-TIP: Use https://sdkman.io/[SDKMAN!] to install any version of Java.
+TIP: Use https://sdkman.io/[SDKMAN!] to install JDK 25.
 
 ==== Native Compilation:
 

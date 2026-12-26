@@ -56,10 +56,9 @@
 	<properties>
 		<image-metadata.root>${basedir}</image-metadata.root>
 
-		<java.version>17</java.version>
+		<java.version>25</java.version>
 		<resource.delimiter>@</resource.delimiter>
-		<maven.compiler.source>${java.version}</maven.compiler.source>
-		<maven.compiler.target>${java.version}</maven.compiler.target>
+		<maven.compiler.release>${java.version}</maven.compiler.release>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
@@ -71,7 +70,6 @@
 		<!-- plugin dependency versions -->
 
 		<dependency-check-maven.version>13.0.0</dependency-check-maven.version>
-		<!-- Checkstyle 13 and later require Java 21. -->
 		<checkstyle.version>12.3.1</checkstyle.version>
 		<maven-checkstyle-plugin.version>3.6.0</maven-checkstyle-plugin.version>
 		<maven-clean-plugin.version>3.5.0</maven-clean-plugin.version>
